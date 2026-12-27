@@ -1,0 +1,59 @@
+{
+ "credential_flag_patterns": [
+  "certification (is )?required",
+  "must (hold|have) (a |an )?(current |active )?[^.\\n]{0,20}certification"
+ ],
+ "families_priority_order": [
+  "operations_analysis",
+  "business_analysis"
+ ],
+ "family_title_keywords": {
+  "business_analysis": [
+   "business analyst",
+   "business systems analyst",
+   "reporting analyst",
+   "process improvement analyst",
+   "systems analyst"
+  ],
+  "operations_analysis": [
+   "operations analyst",
+   "operations specialist",
+   "process analyst",
+   "program analyst",
+   "operations coordinator",
+   "supply chain analyst",
+   "logistics analyst",
+   "operations associate"
+  ]
+ },
+ "geographies_priority_order": [
+  "austin",
+  "chicago",
+  "remote_us"
+ ],
+ "geography_location_terms": {
+  "austin": [
+   "austin",
+   "round rock",
+   "cedar park",
+   "pflugerville"
+  ],
+  "chicago": [
+   "chicago",
+   "evanston",
+   "schaumburg",
+   "naperville",
+   "oak brook"
+  ],
+  "remote_us": [
+   "remote"
+  ]
+ },
+ "minimum_salary": 65000,
+ "notes": [
+  "SAMPLE CONFIG. The persona, keyword sets, and locations in this file are invented examples for a mid-level operations analyst search; replace all of it with your own.",
+  "minimum_salary is a single flat floor: a posting whose stated salary range tops out below it is dropped and counted as dropped_below_minimum_salary. A posting with no stated salary is kept. Salary figures are only ever captured verbatim from the ATS feed or the posting text, never estimated.",
+  "credential_flag_patterns flag a posting for the human reviewer when it states a certification requirement flatly. A flag is never a silent drop, and a mere 'preferred' mention does not set it.",
+  "Discovery leads (results/discovery.json) get the same salary assessment as an annotation only (salary_gate_would_drop); the floor never drops a lead."
+ ]
+}
